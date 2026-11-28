@@ -24,9 +24,14 @@ const { title, subtitle } = Astro.props;
   </section>
 
   <footer class="border-t border-white/5">
-    <div class="max-w-6xl mx-auto px-5 py-8 flex items-center justify-between text-sm text-neutral-500">
+    <div class="max-w-6xl mx-auto px-5 py-8 flex flex-wrap items-center justify-between gap-4 text-sm text-neutral-500">
       <span>© 2026 Singlado</span>
-      <a href="/" class="hover:text-neutral-300">← Home</a>
+      <nav class="flex flex-wrap items-center gap-4">
+        <a href="/privacy" class="hover:text-neutral-300">Privacy</a>
+        <a href="/terms" class="hover:text-neutral-300">Terms</a>
+        <a href="/account-deletion" class="hover:text-neutral-300">Account deletion</a>
+        <a href="/" class="hover:text-neutral-300">← Home</a>
+      </nav>
     </div>
   </footer>
 
